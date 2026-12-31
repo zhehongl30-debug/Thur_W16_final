@@ -13,6 +13,7 @@ def build_app(ask_fn):
         return result["message"], result["rewritten"], suggestions
 
     with gr.Blocks(title="AI 自傳修飾小幫手") as app:
+        gr.Markdown("使用說明：貼上 50–800 字的自傳，選擇語氣，再按「開始改寫」。")
         gr.Markdown("# AI 自傳修飾小幫手")
         text = gr.Textbox(label="原文", lines=8)
         tone = gr.Dropdown(choices=TONES, value=TONES[0], label="語氣")
