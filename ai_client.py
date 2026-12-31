@@ -56,3 +56,6 @@ def make_fake_ask(reply=DEMO_REPLY):
     def ask(text, tone):
         return reply
     return ask
+
+
+# 任務三：禁止捏造經歷
