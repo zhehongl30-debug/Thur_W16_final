@@ -62,4 +62,5 @@ def polish(text, tone, ask_fn):
     message = f"改寫完成，共 {new_count} 字。"
     if new_count > original_count * LONG_RATIO:
         message += "改寫後比原文長很多，請確認內容。"
-    return _result(True, message, rewritten, suggestions)
+    message += "送出前請再自己讀一遍。"
+    return _result(True, message, rewritten, suggestions)s
